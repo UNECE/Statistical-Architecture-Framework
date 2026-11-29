@@ -10,6 +10,40 @@ website:
     background: light
     search: true
   sidebar:
+    - id: framework
+      title: "Framework"
+      style: floating
+      collapse-level: 2
+      contents:
+        - framework/index.qmd
+        - section: "Foundations"
+          contents:
+            - framework/introduction.qmd
+            - framework/motivation.qmd
+            - framework/strategy.qmd
+        - section: "Business architecture"
+          contents:
+            - framework/business-architecture.qmd
+            - framework/steady-states.qmd
+            - framework/value-chain.qmd
+        - section: "Production value streams"
+          contents:
+            - framework/vs-01.qmd
+            - framework/vs-02.qmd
+            - framework/vs-03.qmd
+            - framework/vs-04.qmd
+            - framework/vs-05.qmd
+            - framework/vs-06.qmd
+        - section: "Supporting value streams"
+          contents:
+            - framework/vs-07.qmd
+            - framework/vs-08.qmd
+            - framework/vs-09.qmd
+            - framework/vs-10.qmd
+        - section: "Data, application and technology"
+          contents:
+            - framework/data-application-architecture.qmd
+            - framework/technology-architecture.qmd
     style: floating
     collapse-level: 1
     contents:
