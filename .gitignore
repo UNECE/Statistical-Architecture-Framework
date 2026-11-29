@@ -3,6 +3,7 @@ site/_site/
 site/.quarto/
 site/_theme-preview/
 themebuild/
+*.bak
 
 # Generated from docs/SAF Framework.md by site/scripts/split-framework.py
 site/framework/introduction.qmd
