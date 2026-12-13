@@ -238,10 +238,9 @@ This reading guide explains how the SAF is built, in which order to read it, and
 
 The SAF follows the layers of TOGAF and ArchiMate (see *Constraints & Assumptions*). Each layer answers one question. Each layer is justified by the layer above it, and each layer gives direction to the layer below it.
 
-|**PLACEHOLDER: Overview of the SAF layers and chapters**|
-|---|
+![SAF Structure](docs/images/c1-1-SAF-Structure.jpg)
 
-| Chapter | Question it answers | Main content | Status **[RG4]** |
+| Chapter | Question it answers | Main content | Status |
 |---|---|---|---|
 | Motivation | *Why* does the NSI change, and what does it want to achieve? | Stakeholders, drivers, assessments, goals, outcomes, principles, requirements, constraints, meaning, value | Developed |
 | Strategy | *What* must the NSI be able to do, and how does it get there? | Capability model, value streams, resources, courses of action and strategies | Developed |
