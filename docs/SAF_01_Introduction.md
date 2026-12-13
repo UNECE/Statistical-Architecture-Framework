@@ -1,4 +1,6 @@
-SAF Architecture Framework
+**chapter 1**
+
+SAF Architecture Framework - Introduction
 ============================
 
 Created on: 07-07-2025
@@ -20,7 +22,7 @@ Current version: 0.10
 |0.10|2026-11-23|Update process and function table layout|
 
 
-## Content
+## 1.1 Content
 [Preface](SAF_01_Introduction.md#preface)
 
 -   [Acknowledgements](SAF_01_Introduction.md#acknowledgements)
@@ -113,7 +115,7 @@ Current version: 0.10
 
 
 
-# Preface
+## 1.2 Preface
 
 The Statistical Architecture Framework (SAF) was developed to support the modernisation of official statistics. This framework responds to the need of national statistical institutes and their partners for shared guidelines and standards. Producing statistics must remain credible, secure, and efficient. At the same time, organisations must adapt quickly to new data sources, higher user expectations, and tighter regulations and budgets. The SAF provides a solid foundation for this and help organisations guide these changes in a controlled and structured way.
 
@@ -125,11 +127,11 @@ The SAF builds on a modular approach where systems are constructed from loose, f
 
 The SAF does not replace existing statistical models, but rather works closely alongside them. It forms the connecting link between organisational strategy, business processes, and technology. This connection helps organisations make consistent decisions and makes sure that organization policy is translated into practice. To improve communication between teams, the SAF uses different visual models. By using a standard notation style, organisations can easily compare and reuse each other's designs. Finally, the SAF is a living framework that will continuously evolve based on practical experience, community feedback, and new technological developments.
 
-## Acknowledgements
+## 1.3 Acknowledgements
 
 TODO
 
-# Introduction
+## 1.4 Introduction
 
 The Statistical Architecture Framework (SAF) provides a common architectural basis for the design, delivery, and evolution of statistical production in National Statistical Institutes (NSIs) and related organisations. It brings together architectural concepts, reference structures, and practical guidance that support consistent decision-making across portfolios and programmes. SAF aims to help statistical organisations modernise with control, while preserving the institutional qualities that make official statistics credible: transparency, quality, impartiality, reproducibility, and public trust.
 
@@ -137,7 +139,7 @@ Statistical organisations are facing a period of accelerated change. Data ecosys
 
 SAF replaces earlier reference documentation by consolidating core architectural ideas into a single framework that is more usable in practice. It is not designed as a theoretical reference alone. It is designed to be applied. SAF supports the translation of strategy into capabilities, services, and implementation choices. It supports alignment across business, methodology, data, applications, and technology. It also supports collaboration between organisations by promoting common patterns, shared viewpoints, and comparable architectural descriptions.
 
-## Purpose
+## 1.5 Purpose
 
 The purpose of SAF is to provide an authoritative, consistent, and actionable framework for developing and governing statistical architectures. It aims to support coherent modernisation across NSIs by providing shared structures for describing needs, designing solutions, and managing change. SAF helps ensure that investments in platforms, data management, methods, and delivery practices strengthen each other instead of competing. It also helps organisations to demonstrate traceability from policy and strategy to implemented solutions, including the controls required for confidentiality, integrity, accountability, and lawful processing.
 
@@ -145,7 +147,7 @@ SAF is intended to enable better outcomes in three areas. First, interoperabilit
 
  Second, quality and robustness, by making architectural choices explicit and reviewable, and by promoting consistent handling of data, metadata, and methodological assets. Third, overall statistical production  effectiveness, by providing a common language and set of expectations that connects architects, methodologists, engineers, managers, and oversight functions.
 
-## Definition of Scope
+## 1.6 Definition of Scope
 
 SAF covers the enterprise architecture concerns that are most relevant to statistical production and dissemination, including the supporting functions that enable them. It addresses the design and evolution of capabilities, information assets, applications and services, and underlying infrastructure and deployment arrangements. It also considers the cross-cutting concerns that are essential for official statistics, such as governance, security, privacy, auditability, reproducibility and the responsible use of data and advanced analytics.
 
@@ -153,7 +155,7 @@ To ensure consistency and practical applicability, SAF is organised according to
 
 SAF does not prescribe a single operating model, a single technology stack, or a single organisational design. It recognises that NSIs differ in mandate, maturity, and context. Instead, it provides a shared architectural foundation that can be adapted to local realities while remaining comparable across organisations. It also assumes that terminology and detailed definitions are managed through a dedicated glossary, which is maintained alongside the framework.
 
-## Target Audience
+## 1.7 Target Audience
 
 This documentation is primarily written for enterprise and data architects, IT architects, methodologists, and IT delivery teams. It is also intended for senior decision-makers such as CIOs and CTOs, and for privacy officers, policy makers, and managers who carry responsibility for compliance, traceability, and responsible data use.
 
@@ -163,18 +165,18 @@ Different roles will use SAF in different ways, while relying on the same underl
 
 SAF is most effective when it is used consistently across the lifecycle of change. It supports early-stage framing by clarifying drivers, objectives, and constraints. It supports design by providing reference structures and viewpoints that guide architecture development. It supports delivery by improving alignment between architecture and implementation decisions. It supports operation and evolution by making dependencies and responsibilities explicit, enabling controlled change and measurable improvement.
 
-## Expected value
+## 1.8 Expected value
 
 The expected value of SAF is a stronger and more coherent statistical architecture practice across NSIs. It supports faster and safer modernisation by reducing ambiguity and rework. It supports reuse by encouraging common building blocks and comparable solution descriptions. It supports trust by embedding governance and assurance concerns into architecture, rather than treating them as afterthoughts. It also supports collaboration across organisations, where shared approaches to interoperability, data governance, and service orientation reduce the effort required to work together.
 In providing a common framework with practical orientation, SAF aims to help statistical organisations remain resilient and responsive. It supports them in delivering high-quality statistics under changing conditions, while maintaining the safeguards and institutional discipline that official statistics require.
 
-## Constraints & Assumptions
+## 1.9 Constraints & Assumptions
 
-### Use of TOGAF and ArchiMate in SAF
+### 1.9.1 Use of TOGAF and ArchiMate in SAF
 
 The SAF builds on two open standards of The Open Group, a global, vendor-neutral consortium that develops technology and architecture standards: the TOGAF® Standard and the ArchiMate® Specification. This section explains what these standards are, why the SAF uses them, and how they relate to each other and to the statistical standards of the UNECE community.
 
-#### What TOGAF is
+#### 1.9.1.1 What TOGAF is
 
 The TOGAF Standard is a framework for developing and governing enterprise architecture. It provides:
 
@@ -184,7 +186,7 @@ The TOGAF Standard is a framework for developing and governing enterprise archit
 
 The SAF refers to the TOGAF Standard, 10th Edition. More information is available at [The Open Group: TOGAF Standard](https://www.opengroup.org/togaf).
 
-#### Why the SAF uses TOGAF
+#### 1.9.1.2 Why the SAF uses TOGAF
 
 The SAF uses TOGAF for three reasons.
 
@@ -211,11 +213,11 @@ The structures of the two standards correspond. The TOGAF Preliminary Phase, Pha
 
 More information is available at [The Open Group: ArchiMate](https://www.opengroup.org/archimate-forum).
 
-#### Relationship with statistical standards
+#### 1.9.1.3 Relationship with statistical standards
 
 TOGAF and ArchiMate are generic standards. The SAF complements them with the standards of the statistical community: GSBPM for statistical business processes, GAMSO for the activities of statistical organisations, GSIM for statistical information objects, and SDMX for the exchange of statistical data and metadata. TOGAF and ArchiMate provide the architectural structure and notation; the statistical standards provide the domain content. The SAF connects the two.
 
-#### Assumptions and constraints
+#### 1.9.1.4 Assumptions and constraints
 
 | ID | Type | Statement |
 |---|---|---|
@@ -228,11 +230,11 @@ TOGAF and ArchiMate are generic standards. The SAF complements them with the sta
 
 TOGAF and ArchiMate are registered trademarks of The Open Group.
 
-## Reading guide
+## 1.10 Reading guide
 
 This reading guide explains how the SAF is built, in which order to read it, and how an NSI can start using it. It also explains how the SAF fits into an NSI's own architecture, how it combines with other reference models, and how legislation enters the architecture.
 
-### 1. How the SAF is structured
+### 1.10.1 How the SAF is structured
 
 The SAF follows the layers of TOGAF and ArchiMate (see *Constraints & Assumptions*). Each layer answers one question. Each layer is justified by the layer above it, and each layer gives direction to the layer below it.
 
@@ -261,7 +263,7 @@ This pattern makes it possible to read a single section without reading the whol
 
 The SAF contains two kinds of content. **Reference content** is shared by most NSIs and can be adopted directly, such as the drivers, goals, principles, capability model and value streams. **Illustrative content** shows the form of elements that each NSI defines for itself, such as assessments, requirements, constraints, resources and courses of action. Illustrative content is never a requirement.
 
-### 2. Reading order
+### 1.10.2 Reading order
 
 The SAF is best read top-down, at least once: from Motivation, through Strategy, to the architecture domains. This order follows the logic of the framework. A business architecture choice only makes sense once the goals and capabilities behind it are clear.
 
@@ -278,7 +280,7 @@ Different readers can follow different routes through the document (see *Target 
 | Privacy officer, auditor | Motivation: principles, constraints | Business Architecture: steady states; VS-07 | Where protection and compliance are built into the chain |
 | Policy maker, manager | Introduction, Motivation: goals, value | Strategy: courses of action | What the framework means for the organisation |
 
-### 3. Positioning the SAF in your own architecture
+### 1.10.3 Positioning the SAF in your own architecture
 
 TOGAF describes a range of architectures, from generic to specific, called the *Enterprise Continuum* **[RG2]**. It runs from foundation architectures, which apply to any organisation, through common systems and industry architectures, to the architecture of one specific organisation.
 
@@ -298,7 +300,7 @@ The SAF is an industry architecture. It is not the architecture of any single NS
 |**PLACEHOLDER: From SAF reference architecture to NSI enterprise architecture to solution architecture**|
 |---|
 
-### 4. Combining the SAF with other reference models
+### 1.10.4 Combining the SAF with other reference models
 
 The SAF rarely stands alone. NSIs also work with statistical standards, with reference models of their own government, and with generic frameworks. These models complement each other, but they can also overlap or conflict.
 
@@ -338,7 +340,7 @@ A deviation from a higher level is a decision for the NSI's architecture governa
 |**PLACEHOLDER: Mapping templates for SAF and national reference models to be added to the toolkit**|
 |---|
 
-### 5. Legislation and regulation
+### 1.10.5 Legislation and regulation
 
 Official statistics operate under strict legal frameworks. Legislation shapes what an NSI may collect, how it must protect data, and how it must publish. The SAF does not describe legislation, because it differs per country. It does describe where legislation enters the architecture.
 
@@ -368,7 +370,7 @@ Compliance is not a separate layer. It is built into the architecture: legal req
 |**PLACEHOLDER: Legal register template to be added to the toolkit**|
 |---|
 
-### 6. Conventions used in this document
+### 1.10.6 Conventions used in this document
 
 | Convention | Meaning |
 |---|---|
